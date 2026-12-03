@@ -22,8 +22,9 @@
     {
       "name": "SonFire Downloader",
       "type": "application",
-      "status": "in_development",
-      "description": "Application Android de téléchargement de médias par lien, avec progression et historique."
+      "status": "source_public",
+      "description": "Application Android de téléchargement de médias par lien, avec progression et historique.",
+      "repo": "https://github.com/SonFire03/SonFire-Downloader"
     },
     {
       "name": "Profil SonFire03",
