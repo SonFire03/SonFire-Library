@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <strong>Deux applis Android : pilote ton PC Linux en USB ou consulte la météo de tes villes.</strong>
+  <strong>Les applis SonFire pour Android : contrôle ton PC, consulte la météo et découvre les projets en cours.</strong>
   <br>
   <a href="#à-découvrir">À découvrir</a> · <a href="https://github.com/SonFire03">Profil GitHub</a> · <a href="catalogue.json">Catalogue JSON</a>
 </p>
@@ -21,3 +21,12 @@ Surveille les capteurs de ton PC Linux et ajuste le volume de chaque appli depui
 Consulte les prévisions heure par heure, affiche tes villes en widget et anime le radar des pluies observées.
 
 **[Télécharger l’APK de test 0.4.1](https://github.com/SonFire03/SonFire-Weather/releases/tag/v0.4.1-debug)** · [Voir les captures et le code](https://github.com/SonFire03/SonFire-Weather#aper%C3%A7u)
+
+
+## En cours de développement
+
+![SonFire Downloader • Android • En développement](assets/card-downloader.svg)
+
+Colle ou partage un lien de média dans l’appli, suis la progression du téléchargement et retrouve tes fichiers dans l’historique.
+
+**En développement · Pas d’APK proposée dans la bibliothèque pour le moment.**

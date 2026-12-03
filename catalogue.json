@@ -20,6 +20,12 @@
       "release": "https://github.com/SonFire03/SonFire-Weather/releases/tag/v0.4.1-debug"
     },
     {
+      "name": "SonFire Downloader",
+      "type": "application",
+      "status": "in_development",
+      "description": "Application Android de téléchargement de médias par lien, avec progression et historique."
+    },
+    {
       "name": "Profil SonFire03",
       "type": "profil",
       "repo": "https://github.com/SonFire03/SonFire03",
