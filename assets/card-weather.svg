@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="200" viewBox="0 0 880 200" role="img" aria-labelledby="title">
+<title id="title">SonFire Weather — TEST 0.4.1</title>
+<defs><linearGradient id="card"><stop stop-color="#111725"/><stop offset="1" stop-color="#241E46"/></linearGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#C5B3FF" stroke-opacity=".12"/></pattern><clipPath id="frame"><rect width="880" height="200" rx="22"/></clipPath></defs>
+<g clip-path="url(#frame)"><rect width="880" height="200" fill="url(#card)"/><rect x="590" width="290" height="200" fill="url(#grid)"/><rect x="0" width="7" height="200" fill="#C5B3FF"/>
+<g fill="none" color="#C5B3FF" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="732" cy="104" r="63"/><circle cx="732" cy="104" r="44"/><circle cx="732" cy="104" r="25"/><path d="M732 104l41-48M655 104h154m-77-79v157" stroke-opacity=".48"/><path d="M650 138l26-18 25 6 32-32 19 8 28-23 27 9"/><circle cx="807" cy="88" r="4" fill="currentColor"/></g>
+<rect x="36" y="32" width="168" height="30" rx="15" fill="#241E46" stroke="#C5B3FF" stroke-opacity=".6"/>
+<text x="52" y="52" fill="#C5B3FF" font-family="system-ui,sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">TEST 0.4.1</text>
+<text x="34" y="120" fill="#F3F7FC" font-family="system-ui,sans-serif" font-size="53" font-weight="750">SonFire Weather</text>
+<text x="38" y="159" fill="#C5B3FF" font-family="system-ui,sans-serif" font-size="15" font-weight="700" letter-spacing="2">ANDROID</text></g>
+<rect x="1" y="1" width="878" height="198" rx="21" fill="none" stroke="#C5B3FF" stroke-opacity=".23"/>
+</svg>

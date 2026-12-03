@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="200" viewBox="0 0 880 200" role="img" aria-labelledby="title">
+<title id="title">SonFire Control — VERSION 0.7.0</title>
+<defs><linearGradient id="card"><stop stop-color="#111725"/><stop offset="1" stop-color="#102638"/></linearGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#69E5CD" stroke-opacity=".12"/></pattern><clipPath id="frame"><rect width="880" height="200" rx="22"/></clipPath></defs>
+<g clip-path="url(#frame)"><rect width="880" height="200" fill="url(#card)"/><rect x="590" width="290" height="200" fill="url(#grid)"/><rect x="0" width="7" height="200" fill="#69E5CD"/>
+<g fill="none" color="#69E5CD" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="650" y="46" width="155" height="89" rx="13"/><path d="M673 99h20l12-24 19 39 15-24h25m-37 45v22m-29 0h58"/><circle cx="783" cy="68" r="4" fill="currentColor"/></g>
+<rect x="36" y="32" width="168" height="30" rx="15" fill="#102638" stroke="#69E5CD" stroke-opacity=".6"/>
+<text x="52" y="52" fill="#69E5CD" font-family="system-ui,sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">VERSION 0.7.0</text>
+<text x="34" y="120" fill="#F3F7FC" font-family="system-ui,sans-serif" font-size="53" font-weight="750">SonFire Control</text>
+<text x="38" y="159" fill="#69E5CD" font-family="system-ui,sans-serif" font-size="15" font-weight="700" letter-spacing="2">ANDROID + LINUX</text></g>
+<rect x="1" y="1" width="878" height="198" rx="21" fill="none" stroke="#69E5CD" stroke-opacity=".23"/>
+</svg>
