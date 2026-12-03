@@ -27,6 +27,13 @@
       "repo": "https://github.com/SonFire03/SonFire-Downloader"
     },
     {
+      "name": "SonFire Studio",
+      "type": "application",
+      "status": "demo_only",
+      "description": "Éditeur photo et vidéo Android en local ; démo photo avec calques et masque.",
+      "demo": "docs/sonfire-studio.md"
+    },
+    {
       "name": "Profil SonFire03",
       "type": "profil",
       "repo": "https://github.com/SonFire03/SonFire03",

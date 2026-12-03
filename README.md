@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <strong>Des applis Android pour piloter ton PC, suivre la météo et organiser tes téléchargements.</strong>
+  <strong>Des applis Android pour piloter ton PC, suivre la météo, organiser tes téléchargements et retoucher tes images.</strong>
   <br>
   <a href="#à-découvrir">À découvrir</a> · <a href="#contribuer">Contribuer</a> · <a href="catalogue.json">Catalogue JSON</a>
 </p>
@@ -38,6 +38,14 @@
     Partage un lien de média, suis le transfert et retrouve le fichier dans ta bibliothèque.<br><br>
     <a href="https://github.com/SonFire03/SonFire-Downloader#du-lien-au-fichier">Aperçu</a> ·
     <a href="https://github.com/SonFire03/SonFire-Downloader">Code</a> · Pas d’APK publique
+  </td>
+</tr>
+<tr>
+  <td width="43%"><a href="docs/sonfire-studio.md"><img src="assets/card-studio.svg" alt="SonFire Studio" width="380"></a></td>
+  <td>
+    <strong>Studio · Démo photo</strong><br>
+    Éclaircis une zone de l’image avec deux calques et un masque, puis reprends le projet là où tu l’as laissé.<br><br>
+    <a href="docs/sonfire-studio.md">Voir l’avant/après</a> · Pas d’APK proposée
   </td>
 </tr>
 </table>
