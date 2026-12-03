@@ -14,8 +14,10 @@
     {
       "name": "SonFire Weather",
       "type": "application",
-      "status": "private_testing",
-      "description": "Application météo Android : prévisions heure par heure, radar des pluies observées et widgets."
+      "status": "public_testing",
+      "description": "Application météo Android : prévisions heure par heure, radar des pluies observées et widgets.",
+      "repo": "https://github.com/SonFire03/SonFire-Weather",
+      "release": "https://github.com/SonFire03/SonFire-Weather/releases/tag/v0.4.1-debug"
     },
     {
       "name": "Profil SonFire03",
