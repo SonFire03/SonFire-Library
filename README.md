@@ -30,3 +30,7 @@ Consulte les prévisions heure par heure, affiche tes villes en widget et anime 
 Colle ou partage un lien de média dans l’appli, suis la progression du téléchargement et retrouve tes fichiers dans l’historique.
 
 **En développement · Pas d’APK proposée dans la bibliothèque pour le moment.**
+
+## Contribuer
+
+[Guide de contribution](CONTRIBUTING.md) · [Code de conduite](CODE_OF_CONDUCT.md) · [Sécurité](SECURITY.md) · [Licence MIT](LICENSE)
