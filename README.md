@@ -45,7 +45,7 @@
   <td>
     <strong>Studio · Démo photo</strong><br>
     Éclaircis une zone de l’image avec deux calques et un masque, puis reprends le projet là où tu l’as laissé.<br><br>
-    <a href="docs/sonfire-studio.md">Voir l’avant/après</a> · Pas d’APK proposée
+    <a href="docs/sonfire-studio.md">Voir l’avant/après</a> · <a href="https://github.com/SonFire03/SonFire-Studio/releases/tag/v0.9.1-debug">APK de test 0.9.1</a>
   </td>
 </tr>
 </table>

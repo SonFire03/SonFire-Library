@@ -14,6 +14,6 @@
 
 L’avant/après est une **illustration de la démo**, pas une capture de l’interface. L’image est fictive et ne contient aucune donnée personnelle.
 
-**Disponibilité :** cette fiche montre le parcours photo. Le code, l’APK et le fichier de projet de la démo ne sont pas distribués via ce catalogue.
+**Disponibilité :** cette fiche montre le parcours photo. [Dépôt Studio](https://github.com/SonFire03/SonFire-Studio) · [APK de test 0.9.1](https://github.com/SonFire03/SonFire-Studio/releases/tag/v0.9.1-debug). Le fichier projet de la démo n’est pas publié.
 
 [← Retour à SonFire Library](../README.md#à-découvrir)
