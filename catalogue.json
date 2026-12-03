@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "scope": "public",
+  "owner": "SonFire03",
+  "projects": [
+    {
+      "name": "SonFire Control",
+      "type": "application",
+      "repo": "https://github.com/SonFire03/SonFire-Control",
+      "description": "Tableau de bord Android et agent Linux, reliés en USB.",
+      "release": "https://github.com/SonFire03/SonFire-Control/releases/latest",
+      "demo": "https://github.com/SonFire03/SonFire-Control#aper%C3%A7u"
+    },
+    {
+      "name": "Profil SonFire03",
+      "type": "profil",
+      "repo": "https://github.com/SonFire03/SonFire03",
+      "description": "README du profil GitHub de SonFire03."
+    }
+  ]
+}
